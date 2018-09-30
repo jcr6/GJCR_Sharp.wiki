@@ -10,7 +10,7 @@ JCR stands for "Jeroen's Collected Resources", and is basically just a packer pa
 
 The interface speaks for itself. Just load a JCR file and GJCR will list it out and you can view its contents. It has a text viewer for script and text based files. A picture viewer for images. When it can find mplayer, it can use that to play audio files, and everything else is displayed in HEX codes. Extracting is possible (please keep copyright notices in mind!)
 
-# Code dependencies
+# Code dependencies and how to compile it?
 
 In order to compile, it's best if you act this way (explained from Unix providing you have mono and the C# compilers installed).
 ~~~shell
